@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
-   "detalhe": "HTTP 200 · 281 ms"
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
+   "detalhe": "HTTP 200 · 255 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,12 +68,11 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "374 published · 71 rejected · 1 publishing · 44 approved · 7 pending",
+   "detalhe": "375 published · 71 rejected · 44 approved · 7 pending",
    "processo": "online",
    "conteudos": {
-    "published": 374,
+    "published": 375,
     "rejected": 71,
-    "publishing": 1,
     "approved": 44,
     "pending": 7,
     "pendentes_antigos": 0
@@ -91,7 +90,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -111,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -121,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-11-30T21:00:00.000Z",
-   "ultima_publicacao": "2026-11-30T20:59:00.000Z",
+   "ultimo_sinal": "2026-11-30T21:01:00.000Z",
+   "ultima_publicacao": "2026-11-30T21:00:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
