@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
-   "detalhe": "HTTP 200 · 207 ms"
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
+   "detalhe": "HTTP 200 · 399 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -48,11 +48,11 @@
   },
   "ajudante": {
    "estado": "sob_demanda",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z"
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z"
   },
   "arthur": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,13 +68,12 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "378 published · 71 rejected · 42 approved · 1 publishing · 8 pending",
+   "detalhe": "379 published · 71 rejected · 42 approved · 8 pending",
    "processo": "online",
    "conteudos": {
-    "published": 378,
+    "published": 379,
     "rejected": 71,
     "approved": 42,
-    "publishing": 1,
     "pending": 8,
     "pendentes_antigos": 0
    }
@@ -91,7 +90,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -111,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -121,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-01T14:30:00.000Z",
-   "ultima_publicacao": "2026-12-01T14:29:00.000Z",
+   "ultimo_sinal": "2026-12-01T14:31:00.000Z",
+   "ultima_publicacao": "2026-12-01T14:30:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
