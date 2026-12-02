@@ -4,7 +4,7 @@
   "site": {
    "estado": "atencao",
    "ultimo_sinal": "2026-12-02T05:52:00.000Z",
-   "detalhe": "site não respondeu em 10 s"
+   "detalhe": "HTTP 504 · 885 ms"
   },
   "theo": {
    "estado": "ativo",
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T05:51:00.000Z",
+   "ultimo_sinal": "2026-12-02T05:52:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -48,7 +48,7 @@
   },
   "ajudante": {
    "estado": "sob_demanda",
-   "ultimo_sinal": "2026-12-02T05:51:00.000Z"
+   "ultimo_sinal": "2026-12-02T05:52:00.000Z"
   },
   "arthur": {
    "estado": "ativo",
@@ -121,7 +121,7 @@
   "sinapse": {
    "estado": "ativo",
    "ultimo_sinal": "2026-12-02T05:52:00.000Z",
-   "ultima_publicacao": "2026-12-02T05:51:00.000Z",
+   "ultima_publicacao": "2026-12-02T05:52:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
