@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-02T19:30:00.000Z",
+ "gerado_em": "2026-12-02T19:35:00.000Z",
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
-   "detalhe": "HTTP 200 · 245 ms"
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
+   "detalhe": "HTTP 200 · 117 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -48,11 +48,11 @@
   },
   "ajudante": {
    "estado": "sob_demanda",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z"
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z"
   },
   "arthur": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 1,
@@ -61,7 +61,7 @@
     "falhas_consecutivas": 0,
     "revisao": 0,
     "espera_max_ms": 0,
-    "execucao_max_ms": 0,
+    "execucao_max_ms": 60000,
     "ultima_conclusao": "2026-12-01T22:30:00.000Z",
     "ultima_falha": "2026-11-10T15:48:00.000Z",
     "ultima_duracao_ms": 7277,
@@ -85,12 +85,12 @@
   },
   "editor": {
    "estado": "sob_demanda",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "detalhe": "Edição sob demanda pelo Arthur ou painel."
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -110,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -120,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-02T19:34:00.000Z",
-   "ultima_publicacao": "2026-12-02T19:34:00.000Z",
+   "ultimo_sinal": "2026-12-02T19:35:00.000Z",
+   "ultima_publicacao": "2026-12-02T19:35:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
