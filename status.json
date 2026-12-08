@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-08T11:05:00.000Z",
-   "detalhe": "HTTP 200 · 741 ms"
+   "ultimo_sinal": "2026-12-08T11:06:00.000Z",
+   "detalhe": "HTTP 200 · 222 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-08T11:05:00.000Z",
+   "ultimo_sinal": "2026-12-08T11:06:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -92,7 +92,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-08T11:05:00.000Z",
+   "ultimo_sinal": "2026-12-08T11:06:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -122,8 +122,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-08T11:05:00.000Z",
-   "ultima_publicacao": "2026-12-08T11:04:00.000Z",
+   "ultimo_sinal": "2026-12-08T11:06:00.000Z",
+   "ultima_publicacao": "2026-12-08T11:05:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
