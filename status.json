@@ -2,9 +2,9 @@
  "gerado_em": "2026-12-09T06:30:00.000Z",
  "agentes": {
   "site": {
-   "estado": "atencao",
+   "estado": "ativo",
    "ultimo_sinal": "2026-12-09T06:33:00.000Z",
-   "detalhe": "site não respondeu em 10 s"
+   "detalhe": "HTTP 200 · 168 ms"
   },
   "theo": {
    "estado": "ativo",
@@ -121,10 +121,10 @@
    "detalhe": "protótipo — geração manual"
   },
   "sinapse": {
-   "estado": "ativo",
+   "estado": "atencao",
    "ultimo_sinal": "2026-12-09T06:33:00.000Z",
    "ultima_publicacao": "2026-12-09T06:31:00.000Z",
-   "detalhe": "Coleta operacional ativa."
+   "detalhe": "Publicação anterior falhou; nova tentativa automática."
   }
  },
  "controle_url": "https://helicopter-cooperative-align-advantage.trycloudflare.com/"
