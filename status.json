@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:32:00.000Z",
-   "detalhe": "HTTP 200 · 981 ms"
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
+   "detalhe": "HTTP 200 · 349 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:29:00.000Z",
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:29:00.000Z",
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2026-12-09T03:32:00.000Z",
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -92,7 +92,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:32:00.000Z",
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -112,7 +112,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:32:00.000Z",
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -122,9 +122,10 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T03:32:00.000Z",
-   "ultima_publicacao": null,
+   "ultimo_sinal": "2026-12-09T03:33:00.000Z",
+   "ultima_publicacao": "2026-12-09T03:32:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
- }
+ },
+ "controle_url": "https://helicopter-cooperative-align-advantage.trycloudflare.com/"
 }
