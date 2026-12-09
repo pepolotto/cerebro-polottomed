@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-09T11:55:00.000Z",
+ "gerado_em": "2026-12-09T12:00:00.000Z",
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
-   "detalhe": "HTTP 200 · 246 ms"
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
+   "detalhe": "HTTP 200 · 188 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,14 +68,14 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "411 published · 73 rejected · 33 approved · 13 pending · 1 needs_review · 1 failed · 6 aguardando há mais de 7 dias",
+   "detalhe": "411 published · 73 rejected · 32 approved · 13 pending · 2 needs_review · 1 failed · 6 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
     "published": 411,
     "rejected": 73,
-    "approved": 33,
+    "approved": 32,
     "pending": 13,
-    "needs_review": 1,
+    "needs_review": 2,
     "failed": 1,
     "pendentes_antigos": 6
    }
@@ -92,7 +92,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -112,7 +112,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -122,8 +122,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-09T11:59:00.000Z",
-   "ultima_publicacao": "2026-12-09T11:59:00.000Z",
+   "ultimo_sinal": "2026-12-09T12:00:00.000Z",
+   "ultima_publicacao": "2026-12-09T12:00:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
