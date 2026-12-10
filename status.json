@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-10T22:25:00.000Z",
+ "gerado_em": "2026-12-10T22:30:00.000Z",
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T22:29:00.000Z",
-   "detalhe": "HTTP 200 · 181 ms"
+   "ultimo_sinal": "2026-12-10T22:30:00.000Z",
+   "detalhe": "HTTP 200 · 246 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T22:29:00.000Z",
+   "ultimo_sinal": "2026-12-10T22:30:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T22:29:00.000Z",
+   "ultimo_sinal": "2026-12-10T22:30:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2026-12-10T22:29:00.000Z",
+   "ultimo_sinal": "2026-12-10T22:30:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,14 +68,13 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "418 published · 81 rejected · 26 approved · 6 pending · 1 publishing · 6 aguardando há mais de 7 dias",
+   "detalhe": "419 published · 81 rejected · 26 approved · 6 pending · 6 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
-    "published": 418,
+    "published": 419,
     "rejected": 81,
     "approved": 26,
     "pending": 6,
-    "publishing": 1,
     "pendentes_antigos": 6
    }
   },
@@ -111,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T22:29:00.000Z",
+   "ultimo_sinal": "2026-12-10T22:30:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -122,7 +121,7 @@
   "sinapse": {
    "estado": "ativo",
    "ultimo_sinal": "2026-12-10T22:30:00.000Z",
-   "ultima_publicacao": "2026-12-10T22:29:00.000Z",
+   "ultima_publicacao": "2026-12-10T22:30:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
