@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-10T03:25:00.000Z",
+ "gerado_em": "2026-12-10T10:50:00.000Z",
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
-   "detalhe": "HTTP 200 · 778 ms"
+   "ultimo_sinal": "2026-12-10T10:53:00.000Z",
+   "detalhe": "HTTP 200 · 219 ms"
   },
   "theo": {
-   "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
+   "estado": "parado",
+   "ultimo_sinal": "2026-12-10T03:29:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -27,8 +27,8 @@
    "detalhe": "0 na fila · 0 em execução"
   },
   "estela": {
-   "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
+   "estado": "parado",
+   "ultimo_sinal": "2026-12-10T03:29:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -51,8 +51,8 @@
    "ultimo_sinal": "2026-12-08T10:07:00.000Z"
   },
   "arthur": {
-   "estado": "atencao",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
+   "estado": "parado",
+   "ultimo_sinal": "2026-12-10T03:29:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,7 +68,7 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "415 published · 73 rejected · 28 approved · 13 pending · 2 needs_review · 1 failed · 6 aguardando há mais de 7 dias",
+   "detalhe": "415 published · 73 rejected · 28 approved · 13 pending · 2 needs_review · 1 failed · 7 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
     "published": 415,
@@ -77,7 +77,7 @@
     "pending": 13,
     "needs_review": 2,
     "failed": 1,
-    "pendentes_antigos": 6
+    "pendentes_antigos": 7
    }
   },
   "analytics": {
@@ -92,7 +92,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
+   "ultimo_sinal": "2026-12-10T10:53:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -111,8 +111,8 @@
    "detalhe": "0 na fila · 0 em execução"
   },
   "dalton": {
-   "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
+   "estado": "parado",
+   "ultimo_sinal": "2026-12-10T03:29:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -122,10 +122,9 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T03:28:00.000Z",
-   "ultima_publicacao": "2026-12-10T03:27:00.000Z",
+   "ultimo_sinal": "2026-12-10T10:53:00.000Z",
+   "ultima_publicacao": null,
    "detalhe": "Coleta operacional ativa."
   }
- },
- "controle_url": "https://helicopter-cooperative-align-advantage.trycloudflare.com/"
+ }
 }
