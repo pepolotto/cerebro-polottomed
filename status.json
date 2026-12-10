@@ -2,9 +2,9 @@
  "gerado_em": "2026-12-10T23:15:00.000Z",
  "agentes": {
   "site": {
-   "estado": "atencao",
+   "estado": "ativo",
    "ultimo_sinal": "2026-12-10T23:17:00.000Z",
-   "detalhe": "site não respondeu em 10 s"
+   "detalhe": "HTTP 200 · 2595 ms"
   },
   "theo": {
    "estado": "ativo",
@@ -90,7 +90,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T23:17:00.000Z",
+   "ultimo_sinal": "2026-12-10T23:18:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -110,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-10T23:17:00.000Z",
+   "ultimo_sinal": "2026-12-10T23:18:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -120,7 +120,7 @@
   },
   "sinapse": {
    "estado": "atencao",
-   "ultimo_sinal": "2026-12-10T23:17:00.000Z",
+   "ultimo_sinal": "2026-12-10T23:18:00.000Z",
    "ultima_publicacao": "2026-12-10T23:15:00.000Z",
    "detalhe": "Publicação anterior falhou; nova tentativa automática."
   }
