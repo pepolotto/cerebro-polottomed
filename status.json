@@ -4,7 +4,7 @@
   "site": {
    "estado": "ativo",
    "ultimo_sinal": "2026-12-11T10:02:00.000Z",
-   "detalhe": "HTTP 200 · 5238 ms"
+   "detalhe": "HTTP 200 · 650 ms"
   },
   "theo": {
    "estado": "ativo",
@@ -121,7 +121,7 @@
   "sinapse": {
    "estado": "ativo",
    "ultimo_sinal": "2026-12-11T10:02:00.000Z",
-   "ultima_publicacao": "2026-12-11T10:01:00.000Z",
+   "ultima_publicacao": null,
    "detalhe": "Coleta operacional ativa."
   }
  },
