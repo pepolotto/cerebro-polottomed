@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-11T21:01:00.000Z",
-   "detalhe": "HTTP 200 · 238 ms"
+   "ultimo_sinal": "2026-12-11T21:02:00.000Z",
+   "detalhe": "HTTP 200 · 230 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-11T21:00:00.000Z",
+   "ultimo_sinal": "2026-12-11T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-11T21:00:00.000Z",
+   "ultimo_sinal": "2026-12-11T21:01:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2026-12-11T21:00:00.000Z",
+   "ultimo_sinal": "2026-12-11T21:02:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,13 +68,12 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "421 published · 81 rejected · 23 approved · 1 publishing · 9 pending · 6 aguardando há mais de 7 dias",
+   "detalhe": "422 published · 81 rejected · 23 approved · 9 pending · 6 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
-    "published": 421,
+    "published": 422,
     "rejected": 81,
     "approved": 23,
-    "publishing": 1,
     "pending": 9,
     "pendentes_antigos": 6
    }
@@ -111,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-11T21:01:00.000Z",
+   "ultimo_sinal": "2026-12-11T21:02:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -121,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-11T21:01:00.000Z",
-   "ultima_publicacao": "2026-12-11T21:00:00.000Z",
+   "ultimo_sinal": "2026-12-11T21:02:00.000Z",
+   "ultima_publicacao": "2026-12-11T21:01:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
