@@ -2,9 +2,9 @@
  "gerado_em": "2026-12-12T06:25:00.000Z",
  "agentes": {
   "site": {
-   "estado": "atencao",
-   "ultimo_sinal": "2026-12-12T06:26:00.000Z",
-   "detalhe": "site não respondeu em 10 s"
+   "estado": "ativo",
+   "ultimo_sinal": "2026-12-12T06:27:00.000Z",
+   "detalhe": "HTTP 200 · 247 ms"
   },
   "theo": {
    "estado": "ativo",
@@ -90,7 +90,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-12T06:26:00.000Z",
+   "ultimo_sinal": "2026-12-12T06:27:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -110,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2026-12-12T06:26:00.000Z",
+   "ultimo_sinal": "2026-12-12T06:27:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -119,10 +119,10 @@
    "detalhe": "protótipo — geração manual"
   },
   "sinapse": {
-   "estado": "ativo",
-   "ultimo_sinal": "2026-12-12T06:26:00.000Z",
+   "estado": "atencao",
+   "ultimo_sinal": "2026-12-12T06:27:00.000Z",
    "ultima_publicacao": "2026-12-12T06:25:00.000Z",
-   "detalhe": "Coleta operacional ativa."
+   "detalhe": "Publicação anterior falhou; nova tentativa automática."
   }
  },
  "controle_url": "https://union-stanford-ray-owners.trycloudflare.com/"
