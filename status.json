@@ -3,12 +3,12 @@
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
-   "detalhe": "HTTP 200 · 248 ms"
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
+   "detalhe": "HTTP 200 · 272 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,29 +52,29 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "operacional": {
-    "pendentes": 2,
+    "pendentes": 1,
     "em_execucao": 1,
-    "concluidas": 298,
+    "concluidas": 299,
     "falhas": 10,
     "falhas_consecutivas": 0,
     "revisao": 0,
     "espera_max_ms": 780000,
-    "execucao_max_ms": 420000,
-    "ultima_conclusao": "2027-01-01T00:14:00.000Z",
+    "execucao_max_ms": 0,
+    "ultima_conclusao": "2027-01-01T00:22:00.000Z",
     "ultima_falha": "2026-12-19T22:00:00.000Z",
-    "ultima_duracao_ms": 417885,
+    "ultima_duracao_ms": 481720,
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "486 published · 90 rejected · 23 approved · 17 pending · 12 aguardando há mais de 7 dias",
+   "detalhe": "486 published · 90 rejected · 23 approved · 18 pending · 12 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
     "published": 486,
     "rejected": 90,
     "approved": 23,
-    "pending": 17,
+    "pending": 18,
     "pendentes_antigos": 12
    }
   },
@@ -85,12 +85,12 @@
   },
   "editor": {
    "estado": "sob_demanda",
-   "ultimo_sinal": "2027-01-01T00:16:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "detalhe": "Edição sob demanda pelo Arthur ou painel."
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -110,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -120,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T00:21:00.000Z",
-   "ultima_publicacao": "2027-01-01T00:20:00.000Z",
+   "ultimo_sinal": "2027-01-01T00:22:00.000Z",
+   "ultima_publicacao": "2027-01-01T00:21:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
