@@ -1,14 +1,14 @@
 {
- "gerado_em": "2027-01-01T10:00:00.000Z",
+ "gerado_em": "2027-01-01T10:05:00.000Z",
  "agentes": {
   "site": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
-   "detalhe": "HTTP 200 · 166 ms"
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
+   "detalhe": "HTTP 200 · 252 ms"
   },
   "theo": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -28,7 +28,7 @@
   },
   "estela": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -52,7 +52,7 @@
   },
   "arthur": {
    "estado": "atencao",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -68,13 +68,13 @@
     "fora_do_prazo": 0,
     "recuperacao_pendente": 0
    },
-   "detalhe": "486 published · 93 rejected · 23 approved · 16 pending · 12 aguardando há mais de 7 dias",
+   "detalhe": "486 published · 93 rejected · 23 approved · 20 pending · 12 aguardando há mais de 7 dias",
    "processo": "online",
    "conteudos": {
     "published": 486,
     "rejected": 93,
     "approved": 23,
-    "pending": 16,
+    "pending": 20,
     "pendentes_antigos": 12
    }
   },
@@ -90,7 +90,7 @@
   },
   "agnes": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
    "operacional": {
     "pendentes": 0,
     "em_execucao": 0,
@@ -110,7 +110,7 @@
   },
   "dalton": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
    "detalhe": "Sem telemetria de tarefas; somente sinal de processo."
   },
   "boletim": {
@@ -120,8 +120,8 @@
   },
   "sinapse": {
    "estado": "ativo",
-   "ultimo_sinal": "2027-01-01T10:04:00.000Z",
-   "ultima_publicacao": "2027-01-01T10:03:00.000Z",
+   "ultimo_sinal": "2027-01-01T10:05:00.000Z",
+   "ultima_publicacao": "2027-01-01T10:04:00.000Z",
    "detalhe": "Coleta operacional ativa."
   }
  },
